@@ -7,5 +7,9 @@ interaction the player does.
 	<h1>User Interface</h1>
 	<section>
 		<!-- TODO: Dependant on task 3 -->
+<ul>
+<li>1</li>
+<li>2</li>
+</ul>
 	</section>
 </article>
