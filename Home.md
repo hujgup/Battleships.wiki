@@ -1,4 +1,4 @@
-# the team AlphaWolfSquadron Battleship Wiki
+# AlphaWolfSquadron Battleship Wiki
 
 Team members consist of:
 * Andreas Ioannidis - 7521588
