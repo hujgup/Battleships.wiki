@@ -23,7 +23,7 @@ interaction the player does.
 		<p>The screen mode may be changed froma drop-down menu (window, borderless window, full screen).</p>
 	</section>
 	<section>
-		<h2>-n-Game</h2>
+		<h2>In-Game</h2>
 		<p><img src="https://github.com/hujgup/Battleships/blob/master/wiki/images/InGame.png?raw=true" alt="In-Game" /></p>
 		<p>(Correction: "Miss" should be "Misses", plural, if number of misses != 1)</p>
 	</section>
