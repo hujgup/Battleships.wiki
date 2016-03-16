@@ -22,6 +22,13 @@ interaction the player does.
 		<p>The screen resolution may be changed from a drop-down menu.</p>
 		<p>The screen mode may be changed froma drop-down menu (window, borderless window, full screen).</p>
 	</section>
+
+	TEMPLATE:
+	<section>
+		<h2>[NAME]</h2>
+		<p><img src="https://github.com/hujgup/Battleships/blob/master/wiki/images/InGame.png?raw=true" alt="[NAME]" /></p>
+		<p>[DESC]</p>
+	</section>
 <!--
 	TEMPLATE:
 	<section>
