@@ -6,6 +6,6 @@ interaction the player does.
 <article>
 	<h1>User Interface</h1>
 	<section>
-		<!-- TODO: Dependant on task 3 -->
+		[//]: # (TODO: Dependant on task 3)
 	</section>
 </article>
