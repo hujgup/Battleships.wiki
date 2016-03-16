@@ -6,6 +6,28 @@ interaction the player does.
 <article>
 	<h1>User Interface</h1>
 	<section>
-		[//]: # (TODO: Dependant on task 3)
+		<h2>Splash Screen</h2>
+		<p><img src="https://files.slack.com/files-pri/T0NALN63X-F0T0WCZR7/splash.png" alt="Splash screen" /></p>
+		<p>The user will not interact with this screen - it will simply appear while the game is loading.</p>
 	</section>
+	<section>
+		<h2>Main Menu</h2>
+		<p><img src="https://files.slack.com/files-pri/T0NALN63X-F0T0R2CFR/mainmenu.png" alt="Main menu" /></p>
+		<p>The user may click on any of the buttons to either be taken to a new screen, or close the game.</p>
+	</section>
+	<section>
+		<h2>Options</h2>
+		<p><img src="https://files.slack.com/files-pri/T0NALN63X-F0T0WCKG9/globaloptions.png" alt="Options" /></p>
+		<p>The gamma may be changed by sliding the gamma slider left or right.</p>
+		<p>The screen resolution may be changed from a drop-down menu.</p>
+		<p>The screen mode may be changed froma drop-down menu (window, borderless window, full screen).</p>
+	</section>
+<!--
+	TEMPLATE:
+	<section>
+		<h2>[NAME]</h2>
+		<p><img src="[URL]" alt="[NAME]" /></p>
+		<p>[DESC]</p>
+	</section>
+-->
 </article>
