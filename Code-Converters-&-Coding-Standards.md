@@ -1,6 +1,6 @@
 Tools that can be used to convert vb.net code to c#
-	- http://converter.telerik.com/
-		○ Converts vb.net code to c# and visa versa
+* http://converter.telerik.com/
+		* * Converts vb.net code to c# and visa versa
 		○ Simple to use
 		○ Graphical interface
 	- http://codeconverter.sharpdevelop.net/SnippetConverter.aspx
